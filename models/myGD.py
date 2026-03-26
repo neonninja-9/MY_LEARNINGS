@@ -1,0 +1,3 @@
+def myGD(old , new):
+    
+    
