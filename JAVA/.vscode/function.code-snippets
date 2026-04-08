@@ -1,0 +1,13 @@
+{
+	
+	"Function body java": {
+		"prefix": "fun",
+		"body": [
+			"public static $1 $2($3){",
+			"\t$4;",
+			"}",
+		],
+		"description": "prints funtion body injava"
+	}
+
+}
