@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": [
+        "."
+    ],
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "code-runner.runInTerminal": true,
+    "code-runner.fileDirectoryAsCwd": false,
+    "code-runner.executorMap": {
+        "java": "cd \"$workspaceRoot\" && file=\"$relativeFile\" && javac \"$file\" && class=\"${file%.java}\" && class=\"${class//\\//.}\" && java \"$class\""
+    }
+}
