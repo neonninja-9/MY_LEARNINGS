@@ -18,5 +18,6 @@ public class StaticKeywordDemo {
         System.out.println("Created employees: " + Employee.employeeCount);
         System.out.println("First employee name: " + first.name);
         System.out.println("Second employee name: " + second.name);
+        System.out.println("Accessing employee count through class: " + Employee.employeeCount);
     }
 }

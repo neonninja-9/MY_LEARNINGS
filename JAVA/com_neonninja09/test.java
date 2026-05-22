@@ -1,13 +1,10 @@
 public class test {
-    public class Node {
-        Node next;
+    public static int[] getArray() {
+        return new int[] { 1, 2, 3 };
     }
 
-    public static  void main(String[] args) {
-        test t = new test();
-        Node n1 = t.new Node();
-
-        
+    public static void main(String[] args) {
+        System.out.println(java.util.Arrays.toString(getArray()));
 
     }
 

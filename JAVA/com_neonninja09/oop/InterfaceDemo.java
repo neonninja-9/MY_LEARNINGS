@@ -2,7 +2,7 @@ package oop;
 
 public class InterfaceDemo {
     private interface PaymentMethod {
-        void pay(int amount);
+        void pay(int amount);//an abstract method, can't have concrete method
     }
 
     private static class UpiPayment implements PaymentMethod {

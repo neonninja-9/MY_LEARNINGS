@@ -21,11 +21,12 @@ public class PolymorphismDemo {
         }
     }
 
-    public static void playSound(Animal animal) {
+    public static void playSound(Animal animal) {//an parent class referance can handle it's childs
         animal.sound();
     }
 
     public static void main(String[] args) {
+
         playSound(new Dog());
         playSound(new Cat());
     }
