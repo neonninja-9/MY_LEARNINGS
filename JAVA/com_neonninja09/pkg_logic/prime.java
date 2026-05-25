@@ -1,4 +1,3 @@
-package pkg_logic;
 
 public class prime {
     public static void getPrime(int n){

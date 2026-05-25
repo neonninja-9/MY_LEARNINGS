@@ -1,4 +1,3 @@
-package oop;
 
 public class AbstractionDemo {
     private abstract static class Shape {

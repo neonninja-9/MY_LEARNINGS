@@ -1,4 +1,3 @@
-package arrays_strings;
 
 import java.util.Arrays;
 

@@ -1,4 +1,3 @@
-package logic_building;
 public class reverse {
     public static void main(String[]args){
         StringBuilder s = new StringBuilder("gourav");

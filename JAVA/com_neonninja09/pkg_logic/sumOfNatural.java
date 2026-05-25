@@ -1,4 +1,3 @@
-package pkg_logic;
 
 public class sumOfNatural {
     public static int naturalSum(int n){

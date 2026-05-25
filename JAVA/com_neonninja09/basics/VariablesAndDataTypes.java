@@ -1,4 +1,3 @@
-package basics;
 
 public class VariablesAndDataTypes {
     public static void main(String[] args) {

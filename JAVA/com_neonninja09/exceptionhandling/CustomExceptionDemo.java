@@ -1,4 +1,3 @@
-package exceptionhandling;
 
 public class CustomExceptionDemo {
     private static class InvalidAgeException extends Exception {

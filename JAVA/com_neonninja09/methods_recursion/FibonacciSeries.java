@@ -1,4 +1,3 @@
-package methods_recursion;
 
 public class FibonacciSeries {
     public static int fibonacciRecursive(int number) {

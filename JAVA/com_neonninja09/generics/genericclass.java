@@ -1,4 +1,3 @@
-package generics;
 
 public class genericclass {
     private static class Calculator<T extends Number> {

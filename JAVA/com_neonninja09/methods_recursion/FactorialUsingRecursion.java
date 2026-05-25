@@ -1,4 +1,3 @@
-package methods_recursion;
 
 public class FactorialUsingRecursion {
     public static long factorial(int number) {

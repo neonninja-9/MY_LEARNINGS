@@ -1,4 +1,3 @@
-package pkg_logic;
 
 public class even_odd {
 

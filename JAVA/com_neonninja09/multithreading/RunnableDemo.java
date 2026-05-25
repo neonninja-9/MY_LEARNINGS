@@ -1,4 +1,3 @@
-package multithreading;
 
 public class RunnableDemo {
     private static class PrintTask implements Runnable {

@@ -1,4 +1,3 @@
-package multithreading;
 
 public class SynchronizationDemo {
     private static class Counter {

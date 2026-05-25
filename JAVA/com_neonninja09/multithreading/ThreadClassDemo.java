@@ -1,4 +1,3 @@
-package multithreading;
 
 public class ThreadClassDemo {
     private static class WorkerThread extends Thread {

@@ -1,4 +1,3 @@
-package basics;
 
 public class TypeCastingDemo {
     public static void main(String[] args) {

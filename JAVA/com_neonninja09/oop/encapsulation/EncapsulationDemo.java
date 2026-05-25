@@ -1,4 +1,3 @@
-package oop;
 
 public class EncapsulationDemo {
     private static class BankAccount {

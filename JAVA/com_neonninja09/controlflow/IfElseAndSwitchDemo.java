@@ -1,4 +1,3 @@
-package controlflow;
 
 public class IfElseAndSwitchDemo {
     public static void main(String[] args) {

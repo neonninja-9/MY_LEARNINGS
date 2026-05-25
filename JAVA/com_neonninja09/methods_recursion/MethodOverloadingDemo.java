@@ -1,4 +1,3 @@
-package methods_recursion;
 
 public class MethodOverloadingDemo {
     public static int add(int a, int b) {

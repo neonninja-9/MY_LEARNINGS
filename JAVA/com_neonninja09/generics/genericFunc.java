@@ -1,4 +1,3 @@
-package generics;
 
 public class genericFunc {
     public static <T extends Number> double add(T a, T b){

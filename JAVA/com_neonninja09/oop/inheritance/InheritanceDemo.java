@@ -1,4 +1,3 @@
-package oop;
 
 public class InheritanceDemo {
     private static class Vehicle {

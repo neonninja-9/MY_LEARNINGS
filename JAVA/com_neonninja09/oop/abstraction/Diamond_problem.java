@@ -1,4 +1,3 @@
-package oop;
 
 public class Diamond_problem {
 

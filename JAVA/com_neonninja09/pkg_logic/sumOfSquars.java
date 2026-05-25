@@ -1,4 +1,3 @@
-package pkg_logic;
 
 public class sumOfSquars {
     public static int squarSum (int n){

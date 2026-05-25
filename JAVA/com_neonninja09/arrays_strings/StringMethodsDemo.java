@@ -1,4 +1,3 @@
-package arrays_strings;
 
 public class StringMethodsDemo {
     public static void main(String[] args) {

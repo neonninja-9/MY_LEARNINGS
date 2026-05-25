@@ -1,4 +1,3 @@
-package arrays_strings;
 
 public class PalindromeCheck {
     public static boolean isPalindrome(String input) {

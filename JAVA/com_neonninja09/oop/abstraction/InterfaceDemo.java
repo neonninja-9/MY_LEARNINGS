@@ -1,4 +1,3 @@
-package oop;
 
 public class InterfaceDemo {
     private interface PaymentMethod {
@@ -6,7 +5,7 @@ public class InterfaceDemo {
     }
 
     private static class UpiPayment implements PaymentMethod {
-        @Override
+        //@Override is optional
         public void pay(int amount) {
             System.out.println("Paid " + amount + " using UPI");
         }

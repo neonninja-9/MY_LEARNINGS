@@ -1,4 +1,3 @@
-package controlflow;
 
 public class PrimeNumberCheck {
     public static boolean isPrime(int number) {

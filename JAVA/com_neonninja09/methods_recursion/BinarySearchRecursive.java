@@ -1,4 +1,3 @@
-package methods_recursion;
 
 public class BinarySearchRecursive {
     public static int binarySearch(int[] numbers, int target, int left, int right) {

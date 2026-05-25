@@ -1,4 +1,3 @@
-package exceptionhandling;
 
 public class TryCatchFinallyDemo {
     public static void main(String[] args) {

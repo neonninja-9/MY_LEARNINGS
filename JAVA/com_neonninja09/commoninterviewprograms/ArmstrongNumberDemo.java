@@ -1,4 +1,3 @@
-package commoninterviewprograms;
 
 public class ArmstrongNumberDemo {
     public static boolean isArmstrong(int number) {

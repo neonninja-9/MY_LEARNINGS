@@ -1,4 +1,3 @@
-package oop;
 
 public class objectClass {
     // every class inherit the object class in java which has some prebuild methodes

@@ -1,4 +1,3 @@
-package arrays_strings;
 
 public class SecondLargestElement {
     public static int findSecondLargest(int[] numbers) {

@@ -1,12 +1,11 @@
-package oop;
 
-public class agregation {
+public class aggregation {
     static class Teacher {
 
     }
 
     static class Department {
-        Teacher teacher;// Department has a referance of a teacher
+        Teacher teacher;// Department has a reference of a teacher
 
         public Department(Teacher teacher) {
             this.teacher = teacher;

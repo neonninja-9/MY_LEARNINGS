@@ -1,4 +1,3 @@
-package oop;
 
 public class PolymorphismDemo {
     private static class Animal {
@@ -8,7 +7,7 @@ public class PolymorphismDemo {
     }
 
     private static class Dog extends Animal {
-        @Override
+        @Override //it's optional but highly recommended
         public void sound() {
             System.out.println("Dog barks");
         }
@@ -21,7 +20,7 @@ public class PolymorphismDemo {
         }
     }
 
-    public static void playSound(Animal animal) {//an parent class referance can handle it's childs
+    public static void playSound(Animal animal) {// an parent class reference can handle it's children
         animal.sound();
     }
 
