@@ -1,0 +1,11 @@
+my today's covered topics
+1. NodeJS architecture
+2. Async JS
+3. Core node modules : fs , path , http
+4. npm 
+5. express
+6. factory function , constructor functions and prototypes in js 
+7. RSET APIs: Design Rules, stateless nature ,
+8. userManagement project 
+9. curl api testing
+10. JWT

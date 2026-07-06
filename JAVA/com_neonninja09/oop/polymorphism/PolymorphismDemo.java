@@ -1,4 +1,3 @@
-
 public class PolymorphismDemo {
     private static class Animal {
         public void sound() {

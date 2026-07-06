@@ -4,8 +4,8 @@
     ],
     "java.configuration.updateBuildConfiguration": "automatic",
     "code-runner.runInTerminal": true,
-    "code-runner.fileDirectoryAsCwd": false,
+    "code-runner.fileDirectoryAsCwd": true,
     "code-runner.executorMap": {
-        "java": "cd \"$workspaceRoot\" && file=\"$relativeFile\" && javac \"$file\" && class=\"${file%.java}\" && class=\"${class//\\//.}\" && java \"$class\""
+        "java": "javac \"$fileName\" && java \"$fileNameWithoutExt\""
     }
 }

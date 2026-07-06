@@ -4,7 +4,7 @@ public class TryCatchFinallyDemo {
         int[] numbers = {10, 20, 30};
 
         try {
-            int result = 10 / 0;
+            int result = numbers[5];
             System.out.println(result);
             System.out.println(numbers[5]);
         } catch (ArithmeticException exception) {
