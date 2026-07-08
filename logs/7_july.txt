@@ -1,0 +1,6 @@
+1. rest api practice
+2. mysql2 package 
+3. creating db connection through nodejs
+4. running queries (perameterized)
+5. faker package
+
