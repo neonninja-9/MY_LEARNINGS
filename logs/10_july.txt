@@ -1,0 +1,7 @@
+1. seriazation and desearialization
+2. options methode cross origin requests workflow 
+3. preflight and simple requests 
+4. route versioning 
+5. http compression, caching
+6. persistence connection and keep alive header
+7. routing basics
