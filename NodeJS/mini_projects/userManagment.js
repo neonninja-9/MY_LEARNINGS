@@ -38,6 +38,18 @@ const verifyToken = (token) => {
     return null;
   }
 };
+
+// function asyncWrap(fn){
+//   return ()=>{
+//     fn();
+//   }
+
+// }
+
+// app.use(asyncWrap){
+//   asyncWrap();
+
+// }
 //-----/users
 app.get("/", (req, res) => {
   res.json("Hi , this is an user Managment server");
